@@ -1,6 +1,5 @@
-a = 2
-b = 3
+def calculate(a, b):
+    return a + b
 
-result = a* b
-print(result)
+print(calculate(2, 3))
 
